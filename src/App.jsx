@@ -27,7 +27,7 @@ import { SiEducative, SiGithub } from "react-icons/si";
 import { FaLinkedinIn } from "react-icons/fa";
 
 import SiPenjadwalan from "./assets/SiPenjadwalann.png";
-import SiBencana from "./assets/SiBencana.jpeg";
+import SiBencana from "./assets/SIBencana.jpeg";
 import tokoapi from "./assets/tokoapi.jpeg";
 import evacumap from "./assets/evacumap.jpeg";
 import DashboardOmron from "./assets/DashboardOmron.png";
