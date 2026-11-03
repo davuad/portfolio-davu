@@ -11,19 +11,17 @@ import {
   Wrench,
   Briefcase,
   GraduationCap,
-  Send,
   ChevronRight,
   Sparkles,
   CheckCircle2,
-  User,
   Award,
   Layers,
   Terminal,
   School,
-  Workflow,
+  Download,
 } from "lucide-react";
 
-import { SiEducative, SiGithub } from "react-icons/si";
+import { SiGithub } from "react-icons/si";
 import { FaLinkedinIn } from "react-icons/fa";
 
 import SiPenjadwalan from "./assets/SiPenjadwalann.png";
@@ -301,7 +299,7 @@ export default function App() {
         "User Research",
       ],
       demoUrl:
-        "https://www.figma.com/design/xiH8FwDrFYwqpmOoaLHCA6/EvacuMap-UI?node-id=3312-765", // Link Figma Design kamu
+        "https://www.figma.com/design/xiH8FwDrFYwqpmOoaLHCA6/EvacuMap-UI?node-id=3312-765", 
       githubUrl: "#", 
       featured: true,
       highlights: [
@@ -369,6 +367,67 @@ export default function App() {
           "Penyelesaian & Defence Tugas Akhir Sistem Penjadwalan Perkuliahan Otomatis (SiPenjadwalan)",
           "Pengajuan Pendaftaran Hak Cipta (HAKI) Software Penjadwalan Kampus & Sistem Manajemen Bencana",
           "Persiapan Kemampuan Bahasa Inggris Intensif (TOEFL Prep)",
+        ],
+      },
+      {
+        period: "2020 - 2023",
+        role: "Sekolah Menengah Atas - MIPA",
+        company: "SMAN 1 Cikarang Barat",
+        description:
+          "Berfokus pada pemahaman sains dan matematika dasar yang menjadi fondasi dalam berpikir logis dan pemecahan masalah di bidang teknologi informasi.",
+        achievements: [
+          "Peringkat 45 Siswa Eligible jurusan MIPA dari 180 siswa",
+        ],
+      },
+    ],
+
+    pelatihan: [
+      {
+        period: "Agu 2024 - Agu 2027",
+        role: "Sertifikasi Pengembang Web Pratama",
+        company: "LSP Informatika (BNSP)",
+        description:
+          "Sertifikasi kompetensi berbasis standar SKKNI untuk pengujian standar kualitas pengembangan perangkat lunak web pratama.",
+        achievements: [
+          "Mengimplementasikan User Interface & Pemrograman Terstruktur",
+          "Menulis kode program sesuai prinsip Clean Code, Guidelines, & Best Practices",
+          "Mengatur struktur fungsi/sumber daya pemrograman secara rapi serta memanfaatkan Library/Komponen Pre-existing",
+        ],
+      },
+      {
+        period: "22 - 26 Juli 2024",
+        role: "Pelatihan Junior Web Developer (VSGA)",
+        company: "Digital Talent Scholarship - BPSDM Komdigi Yogyakarta",
+        description:
+          "Pelatihan berbasis kompetensi intensif 24 Jam Pelatihan (JP) yang diselenggarakan oleh Kementerian Komdigi untuk penguasaan standar pengembangan web modern.",
+        achievements: [
+          "Penyelesaian 24 JP materi pemrograman web terstruktur & implementasi UI",
+          "Penerapan pengkodean berbasis Clean Code, Guidelines, & Best Practices",
+          "Pengorganisasian struktur berkas program rapi & pemanfaatan Pre-Existing Libraries",
+        ],
+      },
+      {
+        period: "Feb 2025 - Feb 2028",
+        role: "Pelatihan Belajar Dasar Pemrograman Web",
+        company: "Dicoding Indonesia",
+        description:
+          "Kelulusan pelatihan kompetensi 41 Jam Pelatihan (JP) yang diverifikasi oleh Dicoding (Google Developers Authorized Training Partner) mengenai fondasi HTML5, CSS3, dan Responsive Web Design.",
+        achievements: [
+          "Penyelesaian 41 JP materi HTML Semantik, Pendalaman CSS3, dan Responsive Layouting dengan Flexbox & Media Query",
+          "Penyelesaian Submission Proyek Akhir pembuatan halaman web interaktif dan terstruktur",
+          "No. Sertifikat: 4EXGV9MM1XRL (Verifikasi: dicoding.com/certificates/4EXGV9MM1XRL)",
+        ],
+      },
+      {
+        period: "01 Feb 2024",
+        role: "Pelatihan Fundamental SQL Using SELECT Statement",
+        company: "DQLab (XERATIC & Universitas Multimedia Nusantara)",
+        description:
+          "Pelatihan penyelesaian modul data science & basis data yang berfokus pada penguasaan kueri SQL dasar menggunakan instruksi SELECT.",
+        achievements: [
+          "Memahami konsep pemrosesan dan ekstraksi data dari relational database (RDBMS)",
+          "Penerapan sintaks SELECT, penyaringan data (WHERE), manipulasi kolom, dan pengurutan data",
+          "Kode Sertifikat: #DQLABSQLT1GTCIKU",
         ],
       },
     ],
@@ -469,11 +528,23 @@ export default function App() {
                 Kontak
               </a>
 
+              {/* BUTTON DOWNLOAD CV (DESKTOP) - STYLING SAMA SEPERTI MENU LAIN */}
+              <a
+                href="/CV_Davu_Andrias_Dzakwan.pdf"
+                download="CV_Davu_Andrias_Dzakwan.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                className={`inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-sm font-medium transition-colors ${darkMode ? "text-slate-300 hover:text-white hover:bg-slate-800/60" : "text-slate-600 hover:text-slate-900 hover:bg-sky-100/60"}`}
+              >
+                <Download size={16} />
+                <span>CV</span>
+              </a>
+
               {/* DARK MODE TOGGLE */}
               <button
                 onClick={() => setDarkMode(!darkMode)}
                 aria-label="Toggle Dark Mode"
-                className={`ml-2 p-2 rounded-xl border transition-all duration-300 ${darkMode ? "bg-slate-900 border-slate-800 text-amber-400 hover:bg-slate-800" : "bg-sky-100/70 border-sky-200 text-slate-700 hover:bg-sky-200/70"}`}
+                className={`ml-1 p-2 rounded-xl border transition-all duration-300 ${darkMode ? "bg-slate-900 border-slate-800 text-amber-400 hover:bg-slate-800" : "bg-sky-100/70 border-sky-200 text-slate-700 hover:bg-sky-200/70"}`}
               >
                 {darkMode ? <Sun size={18} /> : <Moon size={18} />}
               </button>
@@ -540,6 +611,19 @@ export default function App() {
             >
               Kontak
             </a>
+
+            {/* BUTTON DOWNLOAD CV (MOBILE) - STYLING SAMA SEPERTI ITEM MOBILE LAIN */}
+            <a
+              href="/CV_Davu_Andrias_Dzakwan.pdf"
+              download="CV_Davu_Andrias_Dzakwan.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => setMobileMenuOpen(false)}
+              className={`flex items-center gap-2 px-4 py-2.5 rounded-lg text-base font-medium ${darkMode ? "text-slate-200 hover:bg-slate-800" : "text-slate-700 hover:bg-sky-50"}`}
+            >
+              <Download size={18} />
+              <span>Download CV</span>
+            </a>
           </div>
         )}
       </nav>
@@ -566,11 +650,11 @@ export default function App() {
               <p
                 className={`text-lg sm:text-xl max-w-2xl leading-relaxed ${darkMode ? "text-slate-300" : "text-slate-600"}`}
               >
-                Saya mengembangkan antarmuka web yang modern, responsif, dan
-                fungsional. Berfokus pada pengembangan frontend menggunakan
-                React.js dan Tailwind CSS, serta membangun aplikasi web dengan
-                Laravel dan MySQL untuk menghadirkan pengalaman pengguna yang
-                optimal.
+                Saya seorang Web Developer yang berfokus pada pengembangan
+                antarmuka web modern, responsif, dan interaktif. Memiliki
+                pengalaman menggunakan React.js dan Tailwind CSS untuk
+                pengembangan frontend, serta Laravel, PHP, dan MySQL dalam
+                membangun aplikasi web yang fungsional dan mudah digunakan.
               </p>
 
               {/* ACTION BUTTONS */}
@@ -680,8 +764,8 @@ export default function App() {
             <p
               className={`mt-4 text-base sm:text-lg ${darkMode ? "text-slate-400" : "text-slate-600"}`}
             >
-              Mengenal lebih jauh latar belakang, passion, dan dedikasi saya
-              dalam dunia rekayasa perangkat lunak.
+              Mengenal lebih jauh latar belakang, pengalaman, dan perjalanan
+              saya dalam dunia pengembangan web.
             </p>
           </div>
 
@@ -689,19 +773,24 @@ export default function App() {
             {/* BIO TEXT */}
             <div className="lg:col-span-7 space-y-6">
               <h3 className="text-2xl font-bold">
-                Saya seorang Pengembang Web yang berdedikasi menciptakan karya
-                digital berdampak tinggi.
+                Saya adalah lulusan Teknik Informatika yang memiliki
+                ketertarikan dalam membangun aplikasi web yang modern,
+                responsif, dan fungsional.
               </h3>
               <p
                 className={`leading-relaxed ${darkMode ? "text-slate-300" : "text-slate-600"}`}
               >
-                Saya adalah lulusan D3 Teknik Informatika dari Politeknik Negeri
-                Cilacap dengan pengalaman magang sebagai Frontend Web Developer
-                di PT Digital Optima Integra (DOIT). Saya berfokus pada
-                pengembangan antarmuka web menggunakan React.js dan Tailwind
-                CSS, serta memiliki pengalaman menggunakan Laravel, PHP, dan
-                MySQL untuk membangun aplikasi web yang responsif dan
-                fungsional.
+                Saya merupakan lulusan D3 Teknik Informatika dari Politeknik
+                Negeri Cilacap yang memiliki minat pada bidang Web Development,
+                khususnya Frontend Development. Saya memiliki pengalaman magang
+                selama lima bulan sebagai Frontend Web Developer di PT Digital
+                Optima Integra (DOIT), dengan keterlibatan dalam pengembangan
+                dashboard monitoring industri dan aplikasi berbasis web. <br />{" "}
+                Saya terbiasa menggunakan React.js dan Tailwind CSS untuk
+                membangun antarmuka pengguna, serta Laravel, PHP, dan MySQL
+                dalam pengembangan aplikasi web. Saya juga senang mempelajari
+                teknologi baru dan mengembangkan solusi digital yang responsif,
+                fungsional, serta sesuai kebutuhan pengguna.
               </p>
               <p
                 className={`leading-relaxed ${darkMode ? "text-slate-300" : "text-slate-600"}`}
@@ -716,25 +805,25 @@ export default function App() {
                 <div className="flex items-center gap-3">
                   <CheckCircle2 className="text-cyan-500 shrink-0" size={20} />
                   <span className="text-sm font-medium">
-                    Pengembangan Clean Code
+                    Pengembangan Antarmuka Web
                   </span>
                 </div>
                 <div className="flex items-center gap-3">
                   <CheckCircle2 className="text-cyan-500 shrink-0" size={20} />
                   <span className="text-sm font-medium">
-                    Desain Piksel Presisi
+                    Desain UI Responsif
                   </span>
                 </div>
                 <div className="flex items-center gap-3">
                   <CheckCircle2 className="text-cyan-500 shrink-0" size={20} />
                   <span className="text-sm font-medium">
-                    Optimasi Performa Web
+                    Pengembangan Aplikasi Berbasis Web
                   </span>
                 </div>
                 <div className="flex items-center gap-3">
                   <CheckCircle2 className="text-cyan-500 shrink-0" size={20} />
                   <span className="text-sm font-medium">
-                    Kolaborasi Tim yang Solid
+                    Problem Solving & Kolaborasi Tim
                   </span>
                 </div>
               </div>
@@ -1167,7 +1256,19 @@ export default function App() {
                     : "bg-white text-slate-600 border border-sky-100 shadow-sm"
               }`}
             >
-              <GraduationCap size={18} /> Pendidikan & Sertifikasi
+              <GraduationCap size={18} /> Pendidikan
+            </button>
+            <button
+              onClick={() => setActiveTimeline("pelatihan")}
+              className={`px-6 py-3 rounded-2xl font-bold text-sm transition-all duration-300 flex items-center gap-2 ${
+                activeTimeline === "pelatihan"
+                  ? "bg-gradient-to-r from-blue-600 to-cyan-600 text-white shadow-lg shadow-blue-500/20"
+                  : darkMode
+                    ? "bg-slate-900 text-slate-400"
+                    : "bg-white text-slate-600 border border-sky-100 shadow-sm"
+              }`}
+            >
+              <GraduationCap size={18} /> Pelatihan & Sertifikasi
             </button>
           </div>
 
@@ -1336,9 +1437,7 @@ export default function App() {
         className={`py-8 border-t text-center text-xs transition-colors duration-300 ${darkMode ? "border-slate-900 text-slate-500" : "border-sky-200 text-slate-600"}`}
       >
         <div className="max-w-7xl mx-auto px-4">
-          <p>
-            © {new Date().getFullYear()} Davu Andrias Dzakwan
-          </p>
+          <p>© {new Date().getFullYear()} Davu Andrias Dzakwan</p>
         </div>
       </footer>
     </div>
