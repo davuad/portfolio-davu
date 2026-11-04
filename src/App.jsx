@@ -692,7 +692,7 @@ export default function App() {
                     <SiGithub size={18} />
                   </a>
                   <a
-                    href="#"
+                    href="https://www.linkedin.com/in/davu-andrias-dzakwan/"
                     className={`p-2.5 rounded-xl border transition-all duration-300 hover:scale-110 ${darkMode ? "bg-slate-900/80 border-slate-800 text-slate-300 hover:text-white hover:border-blue-500" : "bg-white border-sky-200 text-slate-600 hover:text-slate-900 hover:border-blue-500 shadow-sm"}`}
                   >
                     <FaLinkedinIn size={18} />
@@ -1416,7 +1416,7 @@ export default function App() {
               </a>
 
               <a
-                href="https://linkedin.com/in/davuandrias"
+                href="https://www.linkedin.com/in/davu-andrias-dzakwan/"
                 target="_blank"
                 rel="noreferrer"
                 className={`px-6 py-3.5 rounded-2xl border flex items-center gap-3 text-sm font-semibold transition-all duration-300 hover:scale-105 ${
